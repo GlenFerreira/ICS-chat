@@ -1,0 +1,6 @@
+GlenFerreira
+glenarison@gmail.com
+
+git config --global user.name "GlenFerreira"
+
+git config --global user.email "glenarison@gmail.com"
