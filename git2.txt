@@ -1,0 +1,9 @@
+https://github.com/GlenFerreira/temrepo.git
+
+GlenFerreira
+glenarison@gmail.com
+
+git config --global user.name "GlenFerreira"
+git config --global user.email "glenarison@gmail.com"
+
+git remote add origin https://github.com/GlenFerreira/temrepo.git
