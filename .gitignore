@@ -1,2 +1,5 @@
 venv/
 git2.txt
+.env
+antigo/
+old/
